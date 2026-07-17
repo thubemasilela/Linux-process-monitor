@@ -1,0 +1,24 @@
+# kernel module build files
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+*.cmd
+*.d
+.tmp_versions/
+modules.order
+Module.symvers
+
+# Complied programs
+projectUserSpace
+pollSpace
+
+# Python
+__pycacher__/
+*.pyc
+
+# Editor files
+.vscode/
